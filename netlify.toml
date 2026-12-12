@@ -1,0 +1,10 @@
+# Plain static site: a single self-contained HTML file, no build step.
+[build]
+  publish = "."
+  command = ""
+
+# There is no index.html, so serve the game at the site root.
+[[redirects]]
+  from = "/"
+  to = "/Shaxmat.html"
+  status = 200
